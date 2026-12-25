@@ -45,8 +45,16 @@ Full CSV: [`data/deployment_tco_scenarios.csv`](data/deployment_tco_scenarios.cs
 | Lean EU Docker | `$6.49/mo` | Workers AI + Groq free | Hetzner CX23 EU (4 GB) | EU-only low price |
 | Growth Stack | `$32.48/mo` | Paid overflow as needed | Hetzner CX23 + Firecrawl + Mailcoach | Monthly spend starts |
 
+## Companion Open Benchmarks (MIT)
+
+- [`indie-saas-pricing-benchmark-2026`](https://github.com/WooodHead/indie-saas-pricing-benchmark-2026) — SaaS pricing percentiles & 12 functional need-tag groups
+- [`saas-payment-stack-benchmark-2026`](https://github.com/WooodHead/saas-payment-stack-benchmark-2026) — Payment processor adoption & Stripe vs MoR fee calculator
+- [`saas-growth-channels-2026-benchmark`](https://github.com/WooodHead/saas-growth-channels-2026-benchmark) — 9 distribution channels across 31,294 software products
+- [`saas-free-tier-and-trial-benchmark-2026`](https://github.com/WooodHead/saas-free-tier-and-trial-benchmark-2026) — 24-category free-tier, free-trial & quote-only benchmarks
+- [`chrome-extension-monetization-2026-benchmark`](https://github.com/WooodHead/chrome-extension-monetization-2026-benchmark) — 18-category Chrome extension IAP & 10k+ user rates (350,377 extensions)
+
 ## License
 
 MIT — verify live quotas and pricing directly on each vendor's official page before deploying production workloads.
 
-*Tip: Launching an indie SaaS on a lean stack? Check your live homepage conversion & SEO score for free at [TeardownDesk](https://audit.windtask.com/).*
+*Tip: Launching an indie SaaS on a lean stack? Check your live homepage conversion & SEO score for free at [TeardownDesk](https://audit.windtask.com/), or compare live free AI credits at [FreeStack](https://credits.windsail.link).*
