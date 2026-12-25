@@ -4,6 +4,7 @@ Verified **December 2026** open dataset (CSV) and zero-dependency Python cost es
 
 - **Interactive web comparison & stack calculator:** https://credits.windsail.link/
 - **Free 10-point SaaS landing page teardown (before you launch):** https://audit.windtask.com/
+- **Companion benchmarks (MIT):** [2026 Indie SaaS Pricing & Need-Tag Data](https://github.com/WooodHead/indie-saas-pricing-benchmark-2026) · [2026 Stripe vs MoR Payment Fees CLI](https://github.com/WooodHead/saas-payment-stack-benchmark-2026)
 
 ## Free LLM API Tiers (2026)
 
@@ -32,6 +33,17 @@ python3 scripts/estimate_mvp_cost.py --list
 python3 scripts/estimate_mvp_cost.py --preset lean-eu
 python3 scripts/estimate_mvp_cost.py --include gemini-ai-studio groq-cloud linode
 ```
+
+## Typical Monthly Deployment Scenarios (2026)
+
+Full CSV: [`data/deployment_tco_scenarios.csv`](data/deployment_tco_scenarios.csv)
+
+| Scenario | Est. Burn | LLM Tier | Hosting Tier | Main Trade-off |
+| :--- | ---: | :--- | :--- | :--- |
+| Zero-Dollar Prototype | `$0.00/mo` | Gemini / Groq free | Cloudflare Workers free | Rate limits & privacy terms |
+| Global IPv4 Starter | `$5.00/mo` | OpenRouter / Gemini free | Linode or Vultr 1 GB IPv4 | Tight 1 GB RAM |
+| Lean EU Docker | `$6.49/mo` | Workers AI + Groq free | Hetzner CX23 EU (4 GB) | EU-only low price |
+| Growth Stack | `$32.48/mo` | Paid overflow as needed | Hetzner CX23 + Firecrawl + Mailcoach | Monthly spend starts |
 
 ## License
 

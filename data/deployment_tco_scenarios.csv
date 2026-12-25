@@ -1,0 +1,5 @@
+scenario,monthly_cost_usd,llm_tier,hosting_tier,email_and_data_addons,main_tradeoff,recommended_for
+Zero-Dollar Prototype,0.00,Gemini AI Studio / Groq free tier,Cloudflare Workers free plan,None,Rate limits & free-tier training privacy caveats,Weekend validation before first user
+Lean EU Docker,6.49,Cloudflare Workers AI + Groq free tier,Hetzner Cloud CX23 EU (2 vCPU / 4 GB),Self-hosted SQLite/Postgres,EU-only low price (US nodes cost more),Solo SaaS serving first 100–500 users
+Global IPv4 Starter,5.00,OpenRouter (:free) + Gemini free tier,Linode Nanode or Vultr IPv4 (1 vCPU / 1 GB),None,Tight 1 GB RAM needs swap or lightweight runtime,APIs & bots needing US/global IPv4
+Growth Stack,32.48,Paid LLM overflow as needed,Hetzner Cloud CX23 EU ($6.49),Firecrawl (~$16) + Mailcoach (~$9.99),Monthly spend starts once free quotas are outgrown,Launching content/agent SaaS with real users
