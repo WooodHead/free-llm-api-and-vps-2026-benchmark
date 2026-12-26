@@ -47,6 +47,7 @@ def main() -> int:
         print(f"    Note: {row['catch_or_tradeoff']}")
     print(f"\nTotal estimated monthly burn: ${total:.2f}/mo")
     print("Interactive calculator: https://credits.windsail.link/")
+    print("SaaS fee calc & $20 custom competitor pack: https://audit.windtask.com/payment-fees")
     return 0
 
 
