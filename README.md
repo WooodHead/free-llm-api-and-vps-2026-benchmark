@@ -55,6 +55,16 @@ Full CSV: [`data/deployment_tco_scenarios.csv`](data/deployment_tco_scenarios.cs
 - [`chrome-extension-monetization-2026-benchmark`](https://github.com/WooodHead/chrome-extension-monetization-2026-benchmark) — 18-category Chrome extension IAP & 10k+ user rates (350,377 extensions)
 - [`saas-launch-directories-and-backlinks-2026`](https://github.com/WooodHead/saas-launch-directories-and-backlinks-2026) — Top 50 launch directories & referring domains across 31,663 commercial products
 
+## Companion Interactive Cost Calculators (2026)
+
+> **Disclosure:** Some calculator and guide links below contain affiliate/partner links via `scrapemath.windseed.app` and `windseed.app`. If you sign up or subscribe through them, we may earn a referral fee or commission at no extra cost to you.
+
+- **Firecrawl vs DIY Playwright VPS Calculator:** [scrapemath.windseed.app](https://scrapemath.windseed.app)
+- **Email Sending Calculator (Mailcoach + AWS SES vs Resend vs Postmark):** [scrapemath.windseed.app/email-math](https://scrapemath.windseed.app/email-math)
+- **AI Meeting Notes Calculator (Granola — 100% off 1st month):** [scrapemath.windseed.app/meeting-math](https://scrapemath.windseed.app/meeting-math)
+- **AI Search Visibility Tracking Guide:** [Promptwatch vs Manual Audits (2026)](https://windseed.app/blog/promptwatch-pricing-vs-manual-ai-tracking-2026)
+- **Google Sheets & Excel `=AI()` Guide:** [Numerous.ai vs DIY OpenAI Script (2026)](https://windseed.app/blog/numerous-ai-pricing-vs-openai-api-sheets-2026)
+
 ## License
 
 MIT — verify live quotas and pricing directly on each vendor's official page before deploying production workloads.
