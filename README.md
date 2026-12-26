@@ -52,6 +52,7 @@ Full CSV: [`data/deployment_tco_scenarios.csv`](data/deployment_tco_scenarios.cs
 - [`saas-growth-channels-2026-benchmark`](https://github.com/WooodHead/saas-growth-channels-2026-benchmark) — 9 distribution channels across 31,294 software products
 - [`saas-free-tier-and-trial-benchmark-2026`](https://github.com/WooodHead/saas-free-tier-and-trial-benchmark-2026) — 24-category free-tier, free-trial & quote-only benchmarks
 - [`chrome-extension-monetization-2026-benchmark`](https://github.com/WooodHead/chrome-extension-monetization-2026-benchmark) — 18-category Chrome extension IAP & 10k+ user rates (350,377 extensions)
+- [`saas-launch-directories-and-backlinks-2026`](https://github.com/WooodHead/saas-launch-directories-and-backlinks-2026) — Top 50 launch directories & referring domains across 31,663 commercial products
 
 ## License
 
