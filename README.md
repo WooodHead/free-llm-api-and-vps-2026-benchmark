@@ -3,7 +3,8 @@
 Verified **December 2026** open dataset (CSV) and zero-dependency Python cost estimator covering 6 free LLM API tiers and 4 entry-level cloud VPS providers — including the rate limits, IPv4 caveats, and data-privacy trade-offs marketing pages hide.
 
 - **Interactive web comparison & stack calculator:** https://credits.windsail.link/
-- **Free 10-point SaaS landing page teardown (before you launch):** https://audit.windtask.com/
+- **Top 50 SaaS launch directories interactive filter:** https://audit.windtask.com/directories
+- **Free 10-point teardown & $20 custom competitor pack:** https://audit.windtask.com/pricing-data
 - **Companion benchmarks (MIT):** [2026 Indie SaaS Pricing & Need-Tag Data](https://github.com/WooodHead/indie-saas-pricing-benchmark-2026) · [2026 Stripe vs MoR Payment Fees CLI](https://github.com/WooodHead/saas-payment-stack-benchmark-2026)
 
 ## Free LLM API Tiers (2026)
