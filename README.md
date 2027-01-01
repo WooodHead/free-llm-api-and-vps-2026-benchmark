@@ -65,6 +65,18 @@ Full CSV: [`data/deployment_tco_scenarios.csv`](data/deployment_tco_scenarios.cs
 - **AI Search Visibility Tracking Guide:** [Promptwatch vs Manual Audits (2026)](https://windseed.app/blog/promptwatch-pricing-vs-manual-ai-tracking-2026)
 - **Google Sheets & Excel `=AI()` Guide:** [Numerous.ai vs DIY OpenAI Script (2026)](https://windseed.app/blog/numerous-ai-pricing-vs-openai-api-sheets-2026)
 
+## Live Commercial Data APIs, Remote MCP & Verified Dev Partners
+
+- **MarketScope Remote MCP (10 free calls/day, no API key):** Connect directly in Claude Code with `claude mcp add --transport http marketscope https://marketscope.windseed.app/mcp` to query 31.6k commercial SaaS pricing pages, 259k digital products, 5.3M iOS apps, 2.57M Android apps, and 310k Chrome extensions ([docs & $19 credit pack / $19/mo](https://marketscope.windseed.app/#pricing)).
+- **Pay-Per-Event Data APIs on Apify Store:** [SaaS Pricing & Traffic Intelligence ($4/1K)](https://apify.com/windseed/saas-pricing-traffic-intelligence) · [Digital Products Marketplace Intel ($2/1K)](https://apify.com/windseed/digital-products-marketplace-intel)
+- **Instant Audit Pack & Custom Teardowns (Dodo Payments):** [Free SPF/DKIM/DMARC Check + 165-Check Audit Pack ($29)](https://audit.windtask.com/email-deliverability) · [2026 SaaS Pricing Benchmark & Custom Competitor Pack ($20)](https://audit.windtask.com/pricing-data)
+
+> **Partner Disclosure:** Links below use tracked referral redirects on `windseed.app/go/`. We may earn a commission if you upgrade, at no extra cost to you.
+
+- [Firecrawl — 10% off paid plans](https://windseed.app/go/firecrawl?from=free-llm-benchmark&surface=github&placement=readme) — turn docs, pricing pages, and changelogs into clean structured data.
+- [Flare — 10-day free trial](https://windseed.app/go/flare?from=free-llm-benchmark&surface=github&placement=readme) — real-time error and exception monitoring for production apps.
+- [Mailcoach — Pay per email sent](https://windseed.app/go/mailcoach?from=free-llm-benchmark&surface=github&placement=readme) — bring your own AWS SES or use hosted transactional and newsletter sending.
+
 ## License
 
 MIT — verify live quotas and pricing directly on each vendor's official page before deploying production workloads.
