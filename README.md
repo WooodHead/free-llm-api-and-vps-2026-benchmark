@@ -67,7 +67,7 @@ Full CSV: [`data/deployment_tco_scenarios.csv`](data/deployment_tco_scenarios.cs
 
 ## Live Commercial Data APIs, Remote MCP & Verified Dev Partners
 
-- **MarketScope Remote MCP (10 free calls/day, no API key):** Connect directly in Claude Code with `claude mcp add --transport http marketscope https://marketscope.windseed.app/mcp` to query 31.6k commercial SaaS pricing pages, 259k digital products, 5.3M iOS apps, 2.57M Android apps, and 310k Chrome extensions ([docs & $19 credit pack / $19/mo](https://marketscope.windseed.app/#pricing)).
+- **MarketScope Remote MCP (2 free calls/day, no API key):** Connect directly in Claude Code with `claude mcp add --transport http marketscope https://marketscope.windseed.app/mcp` to query 31.6k commercial SaaS pricing pages, 475k+ digital products (52 stores), 5.3M iOS apps, 2.57M Android apps, and 310k Chrome extensions ([docs & $19 credit pack / $19/mo](https://marketscope.windseed.app/#pricing)).
 - **Pay-Per-Event Data APIs on Apify Store:** [SaaS Pricing & Traffic Intelligence ($4/1K)](https://apify.com/windseed/saas-pricing-traffic-intelligence) · [Digital Products Marketplace Intel ($2/1K)](https://apify.com/windseed/digital-products-marketplace-intel)
 - **Instant Audit Pack & Custom Teardowns (Dodo Payments):** [Free SPF/DKIM/DMARC Check + 165-Check Audit Pack ($29)](https://audit.windtask.com/email-deliverability) · [2026 SaaS Pricing Benchmark & Custom Competitor Pack ($20)](https://audit.windtask.com/pricing-data)
 
